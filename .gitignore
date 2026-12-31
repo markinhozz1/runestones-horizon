@@ -6,5 +6,6 @@ dist/
 *.pyc
 *.jar
 *.hmod
+*.wasm
 *.log
 .env*
