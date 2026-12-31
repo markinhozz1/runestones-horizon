@@ -1,0 +1,15 @@
+[package]
+name = "runestones-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+description = "Pure rules, registry, persistence codec, and UI pagination for Runestones."
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"

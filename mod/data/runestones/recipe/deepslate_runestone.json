@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:deepslate_bricks",
+    "R": "runestones:rune_shard"
+  },
+  "pattern": [
+    "BBB",
+    "BRB",
+    "BBB"
+  ],
+  "result": {
+    "id": "runestones:deepslate_runestone",
+    "count": 1
+  }
+}

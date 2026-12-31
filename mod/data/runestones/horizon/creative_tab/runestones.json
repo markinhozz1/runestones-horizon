@@ -1,0 +1,13 @@
+{
+  "title": "itemGroup.runestones",
+  "icon": "runestones:stone_runestone",
+  "items": [
+    "runestones:stone_runestone",
+    "runestones:mossy_runestone",
+    "runestones:deepslate_runestone",
+    "runestones:rune_shard",
+    "runestones:recall_scroll",
+    "runestones:bound_scroll",
+    "runestones:travel_stone"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "runestones:stone_runestone",
+    "runestones:mossy_runestone",
+    "runestones:deepslate_runestone"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "runestones:block/runestone_parent",
+  "textures": {
+    "particle": "runestones:block/deepslate_runestone",
+    "stone": "runestones:block/deepslate_runestone",
+    "cap": "runestones:block/deepslate_runestone_cap"
+  }
+}

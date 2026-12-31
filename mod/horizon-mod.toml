@@ -1,0 +1,13 @@
+id = "runestones"
+name = "Runestones"
+version = "0.1.0"
+description = "Original monument fast-travel runestones for Horizon."
+authors = ["Marcos André"]
+license = "MIT"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "b4bc501dc6acf8f57c72b51928cfc5a17ae9188a71c4f9fecb4a6dde8649c03c3e60a14d56261c20e20d84ac398e9be4bb454cf7bb40d6f8e0577c2de2490836"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"

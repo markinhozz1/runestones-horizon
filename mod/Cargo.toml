@@ -1,0 +1,39 @@
+[package]
+name = "runestones"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+description = "Original monument fast-travel runestones for Horizon (Minecraft 26.4.1)."
+
+[package.metadata.horizon]
+sdk = "32847fd831fbc510add5a2596e3350a8df2d0790"
+
+[dependencies]
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
+horizon-core = { path = ".horizon/sdk/api/crates/horizon-core" }
+runestones-core = { path = "../crates/runestones-core" }
+log = "0.4"
+
+[dev-dependencies]
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api", features = ["testing"] }
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[workspace]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"

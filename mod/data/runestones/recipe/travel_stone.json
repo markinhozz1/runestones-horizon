@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": "runestones:rune_shard",
+    "E": "minecraft:ender_pearl"
+  },
+  "pattern": [
+    " R ",
+    "RER",
+    " R "
+  ],
+  "result": {
+    "id": "runestones:travel_stone",
+    "count": 1
+  }
+}

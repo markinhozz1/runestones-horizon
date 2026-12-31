@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "minecraft:paper",
+    "R": "runestones:rune_shard"
+  },
+  "pattern": [
+    "P",
+    "R",
+    "P"
+  ],
+  "result": {
+    "id": "runestones:recall_scroll",
+    "count": 1
+  }
+}

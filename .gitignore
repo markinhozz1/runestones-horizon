@@ -1,0 +1,10 @@
+target/
+mod/target/
+mod/.horizon/
+dist/
+**/__pycache__/
+*.pyc
+*.jar
+*.hmod
+*.log
+.env*

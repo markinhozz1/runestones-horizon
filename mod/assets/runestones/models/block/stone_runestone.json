@@ -1,0 +1,8 @@
+{
+  "parent": "runestones:block/runestone_parent",
+  "textures": {
+    "particle": "runestones:block/stone_runestone",
+    "stone": "runestones:block/stone_runestone",
+    "cap": "runestones:block/stone_runestone_cap"
+  }
+}

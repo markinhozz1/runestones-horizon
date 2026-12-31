@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "runestones:blocks/deepslate_runestone",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "runestones:deepslate_runestone"
+        }
+      ]
+    }
+  ]
+}

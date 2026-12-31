@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:mossy_stone_bricks",
+    "R": "runestones:rune_shard"
+  },
+  "pattern": [
+    "BBB",
+    "BRB",
+    "BBB"
+  ],
+  "result": {
+    "id": "runestones:mossy_runestone",
+    "count": 1
+  }
+}
